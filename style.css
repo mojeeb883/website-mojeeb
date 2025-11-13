@@ -1,0 +1,495 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+
+.alloff {
+    /* background-color: aqua; */
+    display: flex;
+    /* flex-direction: row; */
+
+
+}
+
+.main {
+    display: flex;
+    width: 15.5%;
+    height: 125vh !important;
+}
+
+.container {
+    z-index: 10;
+    background-color: rgba(53, 115, 214, 0.756);
+    /* box-shadow: 10px 10px 20px black,
+    10px 10px 30px black,
+    10px 10px 40px black; */
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    /* padding: 20px;    */
+    width: 100%;
+
+
+}
+
+.logo .one {
+    width: 130px;
+    height: 70px;
+    border-radius: 10px;
+    margin: 20px auto;
+    margin-right: 40px;
+    border: 1px solid white;
+    margin: 30px auto;
+    object-fit: cover;
+}
+
+.menuflex .menu {
+    justify-content: center;
+    margin-top: -2px;
+}
+
+.menu ul {
+    padding: 0;
+    list-style: none;
+    font-size: 10px;
+    width: 100%;
+}
+
+.menu li {
+    margin: 6px 0;
+    font-size: 12px;
+    width: 150px;
+    text-align: center;
+    margin: auto;
+    justify-content: center;
+}
+
+
+.menu .ttt {
+    width: 100%;
+    white-space: nowrap;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 7px;
+    background-color: #444444;
+    padding: 10px;
+    border-radius: 6px;
+    transition: background 0.3s;
+    width: 100%;
+    font-size: 12px;
+}
+
+.menu a:hover {
+    background-color: #555;
+}
+
+.menu ul li a ion-icon {
+    font-size: 15px !important;
+}
+
+
+.content {
+    background-color: rgb(128, 128, 128);
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    width: 100%;
+    height: 130vh;
+    /* /* height: 60px; */
+}
+
+.content {
+    background-color: rgba(53, 115, 214, 0.77)!important;
+    /* box-shadow: 2px 2px 8px  black; */
+    /* z-index: 1; */
+    display: flex;
+    /* border-radius: 5px; */
+    flex-direction: column;
+    align-items: center;
+    padding: 5px;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 70px;
+}
+
+.logoflex {
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 80%;
+    /* height: 20px; */
+    /* padding: 5px; */
+}
+
+.logoright .you {
+    width: 35px;
+    height: 35px;
+    border-radius: 10px;
+    display: flex;
+}
+
+.searchbox input {
+    width: 150px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    font-size: 11px;
+    border-radius: 10px;
+    background: rgba(20, 20, 20, 0.934);
+
+
+}
+
+/* .searchbox ion-icon {
+    z-index: 1;
+    font-size: 15px;
+    color: white;
+    position: absolute ;
+    top: 24px ;
+    right: 400px ;
+} */
+.language input {
+    text-align: center;
+    background-color: rgba(37, 37, 37, 0.904);
+    color: white;
+    border-radius: 10px;
+    font-size: 10px;
+}
+
+.iii {
+    /* margin-top: 6px; */
+    border-radius: 5px;
+    cursor: pointer;
+    width: 13vw;
+    height: 5vw;
+    object-fit: cover !important;
+}
+
+.mooon {
+    /* margin-top: 6px; */
+    border-radius: 5px;
+    cursor: pointer;
+    width: 13vw;
+    height: 5vw;
+    object-fit: cover !important;
+}
+
+.paper {
+    /* margin-top: 6px; */
+    border-radius: 5px;
+    cursor: pointer;
+    width: 13vw;
+    height: 5vw;
+    object-fit: cover !important;
+}
+
+.run {
+    /* margin-top: 6px; */
+    border-radius: 5px;
+    cursor: pointer;
+    width: 13vw;
+    height: 5vw;
+    object-fit: cover !important;
+}
+
+.jomong {
+    /* margin-top: 6px; */
+    border-radius: 5px;
+    cursor: pointer;
+    width: 13vw;
+    height: 5vw;
+    object-fit: cover !important;
+}
+
+.salt {
+    /* margin-top: 6px; */
+    border-radius: 5px;
+    cursor: pointer;
+    width: 13vw;
+    height: 5vw;
+    object-fit: cover !important;
+}
+
+.tyt {
+    /* margin-top: 6px; */
+    border-radius: 5px;
+    cursor: pointer;
+    width: 13vw;
+    height: 5vw;
+    object-fit: cover !important;
+}
+
+.bank {
+    /* margin-top: 6px; */
+    border-radius: 5px;
+    cursor: pointer;
+    width: 40vw;
+    height: 8vw;
+    object-fit: cover !important;
+}
+
+.qauom {
+    /* margin-top: 6px; */
+    border-radius: 5px;
+    cursor: pointer;
+    width: 13vw;
+    height: 5vw;
+    object-fit: cover !important;
+}
+
+.gpg {
+    display: flex;
+    flex-direction: column;
+    margin-right: 390px;
+    margin-bottom: -19px;
+
+}
+
+.pvc {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* margin-bottom: -50px; */
+}
+
+.boxcard {
+
+    cursor: pointer;
+    flex-direction: row;
+    margin: 30px auto;
+    gap: 10px;
+
+}
+
+.card-body a {
+    font-size: 13px;
+    text-decoration: none;
+    color: #555;
+}
+
+.card-body h5 {
+    margin-top: -10px;
+    text-align: center;
+}
+
+.card-body {
+    text-align: center;
+}
+
+.boxcard :hover {
+    /* box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.607); */
+    transform: translateY(-4px);
+    transition: 0.3s;
+}
+
+.confirm {
+    cursor: pointer;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    /* width: 100%; */
+    gap: 8px;
+    /* margin-right: 60px; */
+
+}
+
+/* .confirm :hover { */
+/* box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.607); */
+/* transform: translateY(-4px);
+    transition: 0.3s;
+
+} */
+
+.mine {
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.mine:hover {
+    /* box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.607); */
+    transform: translateY(-4px);
+    transition: 0.3s;
+}
+
+.inside {
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+}
+
+.inside .card:nth-last-child(4) {
+    background-color: rgba(65, 28, 227, 0.79) !important;
+}
+
+.inside .card:nth-last-child(3) {
+    background-color: rgba(28, 144, 227, 0.79) !important;
+}
+
+.inside .card:nth-last-child(2) {
+    background-color: rgba(227, 68, 28, 0.651) !important;
+}
+
+.inside .card:nth-last-child(1) {
+    background-color: rgba(108, 28, 227, 0.594) !important;
+}
+
+.inside .card:hover {
+    /* box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.607); */
+    transform: translateY(-4px);
+    transition: 0.3s;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.content {
+    /* background-color: rgba(221, 221, 221, 0.594); */
+    display: flex;
+    flex-direction: column;
+    /* width: 100%; */
+    
+}
+
+.header {
+    /* background-color: rgba(53, 56, 214, 0.614); */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5px;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 90px !important;
+}
+
+.logoflex {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 80%;
+
+}
+
+.logoright .you {
+    width: 90px;
+    height: 50px;
+    border-radius: 10px;
+    display: flex;
+}
+
+
+
+.language input {
+    text-align: center;
+    background-color: rgba(37, 37, 37, 0.904);
+    color: white;
+    border-radius: 10px;
+}
+
+.list {
+    width: 50%;
+}
+
+.flexbox {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.form-box {
+    background-color: #222;
+    padding: 20px;
+    border-radius: 8px;
+    color: white;
+    width: 200px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.form-box form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-box label {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.form-box input {
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    background-color: #444;
+    color: white;
+}
+
+.form-box button {
+    padding: 10px;
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.form-box button:hover {
+    background-color: #0b5ed7;
+}
+
+.list table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: #333;
+    color: white;
+    font-size: 14px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.list th,
+.list td {
+    padding: 10px;
+    border: 1px solid #444;
+    text-align: center;
+}
+
+.list thead {
+    background-color: #555;
+}
+
+ion-icon {
+    font-size: 18px;
+    cursor: pointer;
+    margin: 0 5px;
+}
+
+.print button {
+    color: white;
+    width: 130px;
+    border-radius: 10px;
+    background-color: rgba(27, 27, 27, 0.764);
+}
